@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đóng góp ý kiến</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: brown;
+        }
+
+        /* Ô Họ và tên + Địa chỉ email màu xanh */
+        input[type="text"],
+        input[type="email"] {
+            background-color: lightblue;
+        }
+
+        /* Ô Ý kiến đóng góp màu hồng */
+        textarea {
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Đóng góp ý kiến cho thư viện của nhà trường</h2>
+
+<form>
+    <p><b>1. Thông tin về người góp ý</b></p>
+
+    <label>Họ và tên:</label><br>
+    <input type="text" name="hoten" value="Nguyễn Thị Tiền"><br><br>
+
+    <label>Địa chỉ email:</label><br>
+    <input type="email" name="email" value="Nguyenthitien23@"><br><br>
+
+    <p><b>2. Đóng góp ý kiến</b></p>
+
+    <p>Thể loại cần bổ sung thêm sách</p>
+    <input type="checkbox"> Truyện ngắn<br>
+    <input type="checkbox"> Tiểu thuyết<br>
+    <input type="checkbox"> Công nghệ thông tin<br>
+    <input type="checkbox"> Truyện tranh<br>
+    <input type="checkbox"> Lịch sử<br><br>
+
+    <label>Ý kiến đóng góp:</label><br>
+    <textarea rows="5" cols="40">nhà vệ sinh</textarea><br><br>
+
+    <input type="submit" value="Góp ý">
+</form>
+
+</body>
+</html>
